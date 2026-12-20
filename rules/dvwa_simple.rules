@@ -1,0 +1,3 @@
+# MediVault Health Systems — Custom Suricata IDS Rule
+# Detects SQL Injection attempts targeting the simulated DVWA patient portal
+alert tcp any any -> any any (msg:"DVWA SQLi simple"; content:"/vulnerabilities/sqli/"; sid:1000004; rev:1;)
